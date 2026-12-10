@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Форма реєстрації</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f6f9;
+      padding: 20px;
+    }
+    .form-box {
+      max-width: 420px;
+      margin: 0 auto;
+      background: #ffffff;
+      padding: 20px;
+      border: 1px solid #d0d7de;
+      border-radius: 6px;
+    }
+    h2 {
+      margin-top: 0;
+      text-align: center;
+    }
+    label {
+      display: block;
+      margin-top: 10px;
+      margin-bottom: 4px;
+      font-size: 14px;
+    }
+    input[type="text"],
+    input[type="email"],
+    input[type="password"],
+    input[type="number"],
+    select {
+      width: 100%;
+      padding: 8px;
+      box-sizing: border-box;
+      border: 1px solid #b8c0cc;
+      border-radius: 4px;
+    }
+    .terms {
+      margin-top: 12px;
+      font-size: 13px;
+    }
+    button {
+      margin-top: 14px;
+      padding: 9px 16px;
+      background-color: #1a73e8;
+      color: #ffffff;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div class="form-box">
+    <h2>Форма реєстрації</h2>
+    <form>
+      <label for="firstName">Ім'я:</label>
+      <input type="text" id="firstName" name="firstName">
+
+      <label for="lastName">Прізвище:</label>
+      <input type="text" id="lastName" name="lastName">
+
+      <label for="email">Електронна пошта:</label>
+      <input type="email" id="email" name="email">
+
+      <label for="password">Пароль:</label>
+      <input type="password" id="password" name="password">
+
+      <label for="confirmPassword">Підтвердження паролю:</label>
+      <input type="password" id="confirmPassword" name="confirmPassword">
+
+      <label for="age">Вік:</label>
+      <input type="number" id="age" name="age" min="1" max="100">
+
+      <label for="gender">Стать:</label>
+      <select id="gender" name="gender">
+        <option value="male">Чоловіча</option>
+        <option value="female">Жіноча</option>
+        <option value="other">Інша</option>
+      </select>
+
+      <div class="terms">
+        <label>
+          <input type="checkbox" id="terms" name="terms">
+          Я погоджуюсь з умовами використання
+        </label>
+      </div>
+
+      <button type="submit">Зареєструватися</button>
+    </form>
+  </div>
+</body>
+</html>
